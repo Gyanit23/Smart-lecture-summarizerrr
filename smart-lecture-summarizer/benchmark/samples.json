@@ -1,0 +1,164 @@
+[
+  {
+    "id": "ml_basics",
+    "title": "Machine Learning Basics",
+    "text": "Machine learning is a branch of artificial intelligence that allows computers to learn patterns from data without being explicitly programmed. In supervised learning, the model is trained on labeled examples, where each input is paired with the correct output. Classification and regression are the two main supervised tasks. Classification predicts a category, while regression predicts a continuous number. Unsupervised learning works with unlabeled data and tries to discover hidden structure, such as groups of similar customers. Clustering is the most common unsupervised technique. A model must be evaluated on data it has never seen during training. Therefore we split the dataset into a training set and a test set. Overfitting happens when a model memorizes the training data and performs poorly on new data. Overfitting is usually caused by a model that is too complex for the amount of data available. Regularization and cross validation are common ways to reduce overfitting. Gradient descent is an optimization algorithm that updates model parameters step by step to minimize the loss function. The learning rate controls how large each step is. If the learning rate is too high, the training may never converge.",
+    "reference_summary": "Machine learning lets computers learn patterns from data. Supervised learning uses labeled data for classification and regression, while unsupervised learning finds hidden structure such as clusters. Models are evaluated on a separate test set to detect overfitting, which can be reduced with regularization and cross validation. Gradient descent minimizes the loss function, and the learning rate controls the step size.",
+    "keywords": [
+      "machine learning",
+      "supervised learning",
+      "unsupervised learning",
+      "classification",
+      "regression",
+      "overfitting",
+      "gradient descent",
+      "learning rate",
+      "regularization"
+    ],
+    "qa": [
+      {
+        "question": "What is overfitting and how can it be reduced?",
+        "keywords": [
+          "memorizes",
+          "regularization",
+          "cross validation"
+        ]
+      },
+      {
+        "question": "What does the learning rate control?",
+        "keywords": [
+          "step",
+          "converge"
+        ]
+      },
+      {
+        "question": "What is the difference between classification and regression?",
+        "keywords": [
+          "category",
+          "continuous number"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "photosynthesis",
+    "title": "Photosynthesis",
+    "text": "Photosynthesis is the process by which plants, algae and some bacteria convert light energy into chemical energy. It takes place mainly in the chloroplasts, which are found in the cells of green leaves. Chlorophyll is the green pigment that absorbs sunlight, especially red and blue light. The process has two main stages, the light dependent reactions and the Calvin cycle. During the light dependent reactions, sunlight splits water molecules into oxygen, protons and electrons. The oxygen is released into the atmosphere as a by product. The energy captured in this stage is stored in two molecules called ATP and NADPH. The Calvin cycle takes place in the stroma of the chloroplast. In the Calvin cycle, carbon dioxide from the air is fixed into glucose using the energy from ATP and NADPH. Plants use glucose as food and as a building material for growth. Photosynthesis is important because it produces the oxygen we breathe. It also forms the base of almost every food chain on Earth. Plants grow slowly in dim light because the light dependent reactions slow down.",
+    "reference_summary": "Photosynthesis converts light energy into chemical energy in the chloroplasts using chlorophyll. The light dependent reactions split water and store energy as ATP and NADPH, and the Calvin cycle uses that energy to turn carbon dioxide into glucose. It produces the oxygen we breathe and supports food chains.",
+    "keywords": [
+      "photosynthesis",
+      "chloroplasts",
+      "chlorophyll",
+      "light dependent reactions",
+      "calvin cycle",
+      "glucose",
+      "oxygen",
+      "atp"
+    ],
+    "qa": [
+      {
+        "question": "Where does photosynthesis take place?",
+        "keywords": [
+          "chloroplasts",
+          "green leaves"
+        ]
+      },
+      {
+        "question": "What happens in the Calvin cycle?",
+        "keywords": [
+          "carbon dioxide",
+          "glucose",
+          "stroma"
+        ]
+      },
+      {
+        "question": "What is chlorophyll?",
+        "keywords": [
+          "green pigment",
+          "sunlight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "os_scheduling",
+    "title": "Operating System Scheduling",
+    "text": "An operating system is the software that manages computer hardware and provides services for application programs. One of its most important jobs is process scheduling. A process is a program that is currently being executed. The CPU scheduler decides which process in the ready queue gets the processor next. First come first served is the simplest algorithm, where processes run in the order they arrive. Its weakness is that a long process can make short processes wait for a very long time. Shortest job first selects the process with the smallest execution time, which gives the minimum average waiting time. However, it can cause starvation of long processes. Round robin gives each process a fixed time slice called a quantum. If a process does not finish within its quantum, it goes to the back of the queue. Round robin is fair and works well for interactive systems because response time stays low. Priority scheduling runs the process with the highest priority first. Aging is a technique that gradually increases the priority of waiting processes to prevent starvation. A context switch happens whenever the CPU moves from one process to another, and it adds overhead.",
+    "reference_summary": "The operating system manages hardware and schedules processes through the CPU scheduler. First come first served is simple but makes short jobs wait, shortest job first minimizes waiting time but can starve long processes, and round robin uses a time quantum to stay fair for interactive systems. Priority scheduling uses aging to prevent starvation, and context switches add overhead.",
+    "keywords": [
+      "operating system",
+      "process",
+      "scheduler",
+      "first come first served",
+      "shortest job first",
+      "round robin",
+      "quantum",
+      "starvation",
+      "priority scheduling",
+      "aging"
+    ],
+    "qa": [
+      {
+        "question": "What is round robin scheduling?",
+        "keywords": [
+          "time slice",
+          "quantum"
+        ]
+      },
+      {
+        "question": "How is starvation prevented?",
+        "keywords": [
+          "aging",
+          "priority"
+        ]
+      },
+      {
+        "question": "What is the weakness of first come first served?",
+        "keywords": [
+          "long process",
+          "short processes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db_normalization",
+    "title": "Database Normalization",
+    "text": "Database normalization is the process of organizing data in tables to reduce redundancy and improve data integrity. Redundant data wastes storage and can lead to update anomalies. An update anomaly occurs when the same fact is stored in many rows and only some of them are changed. Normalization solves this by splitting large tables into smaller related tables. A table is in first normal form when every column holds atomic values and there are no repeating groups. A table is in second normal form when it is in first normal form and every non key column depends on the whole primary key. This rule matters for tables that have a composite primary key. A table is in third normal form when it is in second normal form and no non key column depends on another non key column. Such an indirect dependency is called a transitive dependency. Boyce Codd normal form is a stricter version of third normal form. Normalization improves consistency, but too many joins can slow down read queries. For this reason, designers sometimes use denormalization on purpose in reporting systems.",
+    "reference_summary": "Database normalization organizes data into related tables to reduce redundancy and avoid update anomalies. First, second and third normal form progressively remove repeating groups, partial dependencies and transitive dependencies. Normalization improves consistency, although too many joins can slow reads, so denormalization is sometimes used in reporting systems.",
+    "keywords": [
+      "normalization",
+      "redundancy",
+      "update anomaly",
+      "first normal form",
+      "second normal form",
+      "third normal form",
+      "primary key",
+      "transitive dependency",
+      "denormalization"
+    ],
+    "qa": [
+      {
+        "question": "What is an update anomaly?",
+        "keywords": [
+          "same fact",
+          "many rows"
+        ]
+      },
+      {
+        "question": "When is a table in second normal form?",
+        "keywords": [
+          "first normal form",
+          "whole primary key"
+        ]
+      },
+      {
+        "question": "Why do designers use denormalization?",
+        "keywords": [
+          "joins",
+          "reporting systems"
+        ]
+      }
+    ]
+  }
+]

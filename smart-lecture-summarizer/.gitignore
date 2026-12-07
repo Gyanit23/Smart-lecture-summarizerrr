@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+uploads/*
+!uploads/.gitkeep
+benchmark/samples/audio/*
+!benchmark/samples/audio/.gitkeep
+benchmark/results/*
+!benchmark/results/.gitkeep
+.pytest_cache/
+
+models/*.joblib

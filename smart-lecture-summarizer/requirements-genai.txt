@@ -1,0 +1,3 @@
+# OPTIONAL: semantic embeddings for the RAG chat (large download, pulls in PyTorch).
+# Without it the chat still works using TF-IDF retrieval.
+sentence-transformers>=3.0
